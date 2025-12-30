@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CloudX | Built by Kamalesh G</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#020617,#0f172a);
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  padding:20px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1{
+  color:#38bdf8;
+  font-size:24px;
+}
+
+nav a{
+  color:#cbd5f5;
+  margin-left:25px;
+  text-decoration:none;
+}
+
+nav a:hover{color:#38bdf8;}
+
+/* HERO */
+.hero{
+  padding:90px 80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.hero-text{
+  max-width:520px;
+}
+
+.hero-text h2{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero-text span{color:#38bdf8;}
+
+.hero-text p{
+  color:#cbd5f5;
+  margin-bottom:30px;
+  font-size:18px;
+}
+
+.hero-text button{
+  padding:14px 30px;
+  border:none;
+  background:#38bdf8;
+  color:#020617;
+  font-weight:600;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.hero-image img{
+  width:440px;
+  border-radius:18px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* STORY */
+.story{
+  padding:80px;
+  text-align:center;
+}
+
+.story h3{
+  font-size:34px;
+  margin-bottom:40px;
+}
+
+.story-grid{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.story-box{
+  width:280px;
+  background:rgba(255,255,255,0.07);
+  padding:30px;
+  border-radius:14px;
+}
+
+.story-box.highlight{
+  background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color:#020617;
+}
+
+/* METRICS */
+.metrics{
+  padding:60px;
+  display:flex;
+  justify-content:space-around;
+  background:rgba(255,255,255,0.05);
+  text-align:center;
+  flex-wrap:wrap;
+}
+
+.metric h2{
+  font-size:42px;
+  color:#38bdf8;
+}
+
+/* FEATURES */
+.features{
+  padding:80px;
+  text-align:center;
+}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:30px;
+}
+
+.feature-card{
+  padding:30px;
+  background:rgba(255,255,255,0.08);
+  border-radius:16px;
+}
+
+.feature-card img{
+  width:60px;
+  margin-bottom:15px;
+}
+
+/* ROADMAP */
+.roadmap{
+  padding:80px;
+  text-align:center;
+}
+
+.timeline{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.step{
+  padding:14px 22px;
+  background:rgba(255,255,255,0.08);
+  border-radius:20px;
+}
+
+.step.active{
+  background:#38bdf8;
+  color:#020617;
+}
+
+/* CREATOR */
+.creator{
+  padding:80px;
+  text-align:center;
+}
+
+.creator img{
+  width:140px;
+  border-radius:50%;
+  margin-bottom:20px;
+  border:4px solid #38bdf8;
+}
+
+.creator h3{
+  font-size:28px;
+}
+
+.creator p{
+  color:#cbd5f5;
+  max-width:600px;
+  margin:auto;
+}
+
+/* CTA */
+.cta{
+  padding:80px;
+  text-align:center;
+  background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color:#020617;
+}
+
+.cta button{
+  padding:14px 30px;
+  border:none;
+  background:#020617;
+  color:#fff;
+  border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+  padding:20px;
+  text-align:center;
+  color:#94a3b8;
+}
+
+@media(max-width:900px){
+  .hero{flex-direction:column;text-align:center;}
+  .hero-image img{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>CloudX</h1>
+  <nav>
+    <a href="#">Features</a>
+    <a href="#">Roadmap</a>
+    <a href="#">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Modern SaaS Platform<br>Built by <span>Kamalesh G</span></h2>
+    <p>
+      CloudX helps developers build, deploy, and scale applications
+      faster using modern cloud technologies.
+    </p>
+    <button>Get Started</button>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec" alt="SaaS Dashboard">
+  </div>
+</section>
+
+<section class="story">
+  <h3>Why CloudX?</h3>
+  <div class="story-grid">
+    <div class="story-box">
+      <h4>The Problem</h4>
+      <p>Too many tools, slow workflows, and poor scalability.</p>
+    </div>
+    <div class="story-box highlight">
+      <h4>The Solution</h4>
+      <p>One unified SaaS platform for modern development.</p>
+    </div>
+  </div>
+</section>
+
+<section class="metrics">
+  <div class="metric"><h2>99.9%</h2><p>Uptime</p></div>
+  <div class="metric"><h2>120K+</h2><p>Requests / Day</p></div>
+  <div class="metric"><h2>4.9★</h2><p>User Rating</p></div>
+</section>
+
+<section class="features">
+  <h3>Core Features</h3>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <img src="https://img.icons8.com/fluency/96/speed.png">
+      <h4>Fast Performance</h4>
+      <p>Optimized cloud infrastructure.</p>
+    </div>
+    <div class="feature-card">
+      <img src="https://img.icons8.com/fluency/96/lock.png">
+      <h4>Secure</h4>
+      <p>Enterprise-grade security.</p>
+    </div>
+    <div class="feature-card">
+      <img src="https://img.icons8.com/fluency/96/cloud.png">
+      <h4>Scalable</h4>
+      <p>Built to grow with your users.</p>
+    </div>
+  </div>
+</section>
+
+<section class="roadmap">
+  <h3>Product Roadmap</h3>
+  <div class="timeline">
+    <div class="step">✔ MVP</div>
+    <div class="step">✔ Cloud Scaling</div>
+    <div class="step active">🚀 AI Automation</div>
+    <div class="step">🔒 Enterprise</div>
+  </div>
+</section>
+
+<section class="creator">
+  <img src="https://img.icons8.com/color/344/developer.png" alt="Developer">
+  <h3>Kamalesh G</h3>
+  <p>
+    Independent developer passionate about building scalable,
+    real-world SaaS products with clean UI and strong performance.
+  </p>
+</section>
+
+<section class="cta">
+  <h2>Start Building with CloudX</h2><br>
+  <button>Start Free Trial</button>
+</section>
+
+<footer>
+  © 2025 CloudX · Built by Kamalesh G
+</footer>
+
+</body>
+</html>
